@@ -345,7 +345,7 @@ function App() {
               </div>
               <div className="notice critical">
                 <WarningIcon />
-                <p><strong>Use at your own risk</strong> This tool was build as a small hobby project and we are not responsible for <strong>any loss of funds</strong>
+                <p><strong>Use at your own risk</strong> This tool was build as a small hobby project and we are not responsible for <strong>any loss of funds</strong></p>
               </div>
               <button className="button primary wide" type="button" onClick={() => setScreen('backup')}>
                 Start recovery <ArrowIcon />
